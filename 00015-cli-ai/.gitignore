@@ -1,0 +1,2 @@
+# add node module to gitignore
+node_modules/
